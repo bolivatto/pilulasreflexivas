@@ -2,7 +2,7 @@
 layout: pilula
 title: "A Era do Trabalho Pós-Presencial"
 numero: 50
-numero_original: 51
+numero_original: 50
 autor: "Prof. Dr. Bruno Olivatto"
 ano: 2026
 duracao: "16:58"

@@ -1,6 +1,6 @@
 ---
 layout: pilula
-title: "A beleza nao cabe no feed das redes"
+title: "A beleza não cabe no feed das redes"
 numero: 49
 numero_original: 49
 autor: "Prof. Dr. Bruno Olivatto"
