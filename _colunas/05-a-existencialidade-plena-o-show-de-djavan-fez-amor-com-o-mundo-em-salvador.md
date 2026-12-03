@@ -1,5 +1,5 @@
 ordem: 5
-titulo: "A existencialidade plena: o show de Djavan fez amor com o mundo em Salvador!"
+titulo:  "A existencialidade plena: o show de Djavan fez amor com o mundo em Salvador!"
 autor: "Bruno Olivatto"
 ano: 2026
 veiculo: "Portal Bahia em Tempo Real"
