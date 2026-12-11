@@ -12,3 +12,5 @@ temas:
   - "Música"
   - "Estética"
 ---
+Texto publicado originalmente no Portal Bahia em Tempo Real.
+Acesse a publicação integral pelo link acima.
