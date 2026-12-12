@@ -13,3 +13,4 @@ temas:
   - "Cultura"
   - "Publicidade Digital"
 ---
+Texto originalmente publicado no site 'Bahia em Tempo Real'. 
